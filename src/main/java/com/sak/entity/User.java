@@ -19,6 +19,6 @@ public class User {
     private String gender;
     private Long phoneNumber;
     private String password;
-
+    //Mine
 }
 
